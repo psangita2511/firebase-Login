@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.example.firebaselogin.app-mergeDebugResources-4:/layout/activity_register.xml",
+        "source": "com.example.firebaselogin.app-main-7:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.example.firebaselogin.app-mergeDebugResources-4:/layout/activity_login.xml",
+        "source": "com.example.firebaselogin.app-main-7:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.firebaselogin.app-mergeDebugResources-4:/layout/activity_splash.xml",
+        "source": "com.example.firebaselogin.app-main-7:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.example.firebaselogin.app-mergeDebugResources-4:/layout/activity_home.xml",
+        "source": "com.example.firebaselogin.app-main-7:/layout/activity_home.xml"
+    }
+]

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FAFAFA</color>
+    <color name="black">#000000</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="divider">#E5E7EB</color>
+    <color name="edit_text_bg">#F3F4F6</color>
+    <color name="error">#EF4444</color>
+    <color name="google_btn_bg">#FFFFFF</color>
+    <color name="google_btn_border">#DADCE0</color>
+    <color name="primary">#FF6B35</color>
+    <color name="primary_dark">#E85D2A</color>
+    <color name="primary_light">#FF8C61</color>
+    <color name="success">#10B981</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_hint">#9CA3AF</color>
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="warning">#F59E0B</color>
+    <color name="white">#FFFFFF</color>
+    <string name="already_account">Already have an account? </string>
+    <string name="app_name">Firebase Login</string>
+    <string name="app_version">Version 1.0</string>
+    <string name="btn_google_sign_in">Continue with Google</string>
+    <string name="btn_login">Sign In</string>
+    <string name="btn_logout">Sign Out</string>
+    <string name="btn_register">Create Account</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="create_account">Create Account</string>
+    <string name="default_web_client_id" translatable="false">514474235886-6kd9shga6oe3di1u5reshu67v1bnipng.apps.googleusercontent.com</string>
+    <string name="email_hint">Email Address</string>
+    <string name="error_email_empty">Please enter email address</string>
+    <string name="error_email_invalid">Please enter valid email</string>
+    <string name="error_login_failed">Login failed. Please try again</string>
+    <string name="error_name_empty">Please enter your name</string>
+    <string name="error_password_empty">Please enter password</string>
+    <string name="error_password_short">Password must be at least 6 characters</string>
+    <string name="error_passwords_not_match">Passwords do not match</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="gcm_defaultSenderId" translatable="false">514474235886</string>
+    <string name="google_api_key" translatable="false">AIzaSyAjU8GULyb1P1rNkcHRSK24hmw2DPYKDrI</string>
+    <string name="google_app_id" translatable="false">1:514474235886:android:9150f58ab7c38cb27d60ff</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAjU8GULyb1P1rNkcHRSK24hmw2DPYKDrI</string>
+    <string name="google_storage_bucket" translatable="false">githubdemo-85d5a.firebasestorage.app</string>
+    <string name="loading">Please wait...</string>
+    <string name="logged_in_as">Logged in as</string>
+    <string name="login_subtitle">Sign in to continue</string>
+    <string name="no_account">Don\'t have an account? </string>
+    <string name="or_divider">OR</string>
+    <string name="password_hint">Password</string>
+    <string name="project_id" translatable="false">githubdemo-85d5a</string>
+    <string name="register_subtitle">Join us today</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="success_register">Account created successfully!</string>
+    <string name="success_reset_email">Password reset email sent!</string>
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="welcome_user">Welcome!</string>
+    <style name="EditTextStyle">
+        <item name="android:background">@drawable/bg_edittext</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+    <style name="Theme.FirebaseLogin" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="Theme.FirebaseLogin.Splash" parent="Theme.FirebaseLogin">
+        <item name="android:windowBackground">@color/primary</item>
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

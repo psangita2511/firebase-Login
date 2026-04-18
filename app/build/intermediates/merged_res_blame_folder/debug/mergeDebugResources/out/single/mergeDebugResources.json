@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "com.example.firebaselogin.app-debug-5:/layout_activity_login.xml.flat",
+        "source": "com.example.firebaselogin.app-main-7:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.firebaselogin.app-debug-5:/drawable_ic_google.xml.flat",
+        "source": "com.example.firebaselogin.app-main-7:/drawable/ic_google.xml"
+    },
+    {
+        "merged": "com.example.firebaselogin.app-debug-5:/layout_activity_register.xml.flat",
+        "source": "com.example.firebaselogin.app-main-7:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.example.firebaselogin.app-debug-5:/drawable_bg_google_button.xml.flat",
+        "source": "com.example.firebaselogin.app-main-7:/drawable/bg_google_button.xml"
+    },
+    {
+        "merged": "com.example.firebaselogin.app-debug-5:/layout_activity_splash.xml.flat",
+        "source": "com.example.firebaselogin.app-main-7:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.example.firebaselogin.app-debug-5:/drawable_bg_card.xml.flat",
+        "source": "com.example.firebaselogin.app-main-7:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.example.firebaselogin.app-debug-5:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.firebaselogin.app-main-7:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.firebaselogin.app-debug-5:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.firebaselogin.app-main-7:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.firebaselogin.app-debug-5:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.firebaselogin.app-main-7:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.firebaselogin.app-debug-5:/layout_activity_home.xml.flat",
+        "source": "com.example.firebaselogin.app-main-7:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.example.firebaselogin.app-debug-5:/drawable_bg_button.xml.flat",
+        "source": "com.example.firebaselogin.app-main-7:/drawable/bg_button.xml"
+    },
+    {
+        "merged": "com.example.firebaselogin.app-debug-5:/drawable_bg_edittext.xml.flat",
+        "source": "com.example.firebaselogin.app-main-7:/drawable/bg_edittext.xml"
+    }
+]
